@@ -746,3 +746,17 @@ strong { font-weight: 700; }
   .word-accent .underline path, #stepsPathDraw, .success-check circle, .success-check path { stroke-dashoffset: 0; }
   .ecg-trace { stroke-dasharray: none; }
 }
+
+/* ===== О НАС ===== */
+.about-layout { display: grid; gap: 28px; }
+.about-head .section-title { margin-bottom: 0; }
+.about-body p { color: var(--muted); font-size: 1.04rem; line-height: 1.7; margin: 0 0 16px; max-width: 640px; }
+.about-body .about-lead { color: var(--ink); font-size: 1.2rem; font-weight: 700; line-height: 1.5; }
+.about-body .about-note { margin: 24px 0 0; padding: 18px 20px; background: #fff; border-radius: 16px; border-left: 3px solid var(--coral); font-size: .95rem; }
+@media (min-width: 1000px) {
+  .about-layout { grid-template-columns: 5fr 7fr; gap: 64px; align-items: start; }
+}
+@media (min-width: 1000px) { .nav-link { white-space: nowrap; } }
+@media (min-width: 1000px) and (max-width: 1179px) { .nav { gap: 18px; } .nav-link { font-size: .9rem; } }
+@media (min-width: 1000px) { .nav-phone { white-space: nowrap; } }
+@media (min-width: 1000px) and (max-width: 1079px) { .nav { gap: 14px; } }
